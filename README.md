@@ -1,3 +1,5 @@
+
+
 Micromovies2
 =======================================================================
 
@@ -40,6 +42,4 @@ Micromovies2 is divided into 5 microservices, each having it's purpose. Microser
 
 1. ```git clone https://github.com/farhadf/micromovies2```
 2. ```cd micromovies2```
-2. ```docker-compose up```
-
-
+3. ```docker-compose up```
